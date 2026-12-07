@@ -70,6 +70,9 @@ detectam corrupção, mas não protegem contra uma origem comprometida.
 - Reduzir o tempo de descoberta de versões e o número de requisições de rede,
   por exemplo com cache ou um índice completo de binários do projeto original,
   caso seja disponibilizado.
+- Considerar a compilação de versões históricas a partir do código-fonte do Redis
+  quando não houver binários independentes, conforme a disponibilidade e a
+  compatibilidade do código-fonte. Isso exigiria dependências e tempo adicionais.
 - Melhorar a distinção entre artefatos ausentes e erros de acesso quando o
   servidor de pacotes responde com HTTP 403.
 - Verificar assinaturas ou atestações caso o Redis as publique para esses binários.

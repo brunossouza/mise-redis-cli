@@ -63,6 +63,9 @@ corruption but do not protect against a compromised source.
 
 ## Potential improvements
 
+- Consider building historical versions from Redis source when standalone
+  binaries are unavailable, subject to source availability and compatibility.
+  This would require additional build dependencies and time.
 - Reduce version discovery time and network requests, for example through caching
   or a complete upstream binary index if one becomes available.
 - Improve detection of missing artifacts versus access errors when the package

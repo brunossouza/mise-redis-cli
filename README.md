@@ -1,5 +1,7 @@
 # mise-redis-cli
 
+[Português (Brasil)](README.pt-BR.md)
+
 A [mise](https://mise.jdx.dev/) tool plugin for the official standalone
 [`redis-cli`](https://redis.io/docs/latest/operate/oss_and_stack/install/install-stack/install-redis-cli/).
 It installs the client only, not the Redis server.
@@ -58,6 +60,15 @@ include them. Enabling prereleases can also change what `latest` resolves to.
 Downloads use the official versioned binaries and their SHA-256 files; a missing
 or invalid checksum stops installation. Checksums from the same server detect
 corruption but do not protect against a compromised source.
+
+## Potential improvements
+
+- Reduce version discovery time and network requests, for example through caching
+  or a complete upstream binary index if one becomes available.
+- Improve detection of missing artifacts versus access errors when the package
+  host responds with HTTP 403.
+- Verify signatures or attestations if Redis publishes them for these binaries.
+- Expand tests across supported architectures and network failure scenarios.
 
 ## Development
 
